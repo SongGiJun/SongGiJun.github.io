@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    :  #title name
+title                    : "Gijun Song"
 title_separator          : "-"
 name                     : &name "Gijun Song"
 description              : &description "Personal website of Gijun Song, Mathematics and Computer Science student."   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -52,6 +52,7 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "SongGiJun"
+  notion           : "https://app.notion.com/p/MEMO-37c50703fb5780c989b9cfc7cb8c9d53?source=copy_link"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -166,6 +167,19 @@ include:
   - _pages
   - files
 exclude:
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - AGENTS.md
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
