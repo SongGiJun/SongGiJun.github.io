@@ -34,9 +34,9 @@ Learning Experience
 ### Mathematics
 - Linear Algebra
 - Calculus
-- Number_Theory
-- Real_Analysis
-- Discrete_Mathematics
+- Number Theory
+- Real Analysis
+- Discrete Mathematics
 
 ### Tools
 - Git/GitHub
